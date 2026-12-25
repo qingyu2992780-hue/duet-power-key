@@ -93,6 +93,10 @@
 
 在无障碍里关掉“Duet 电源键”，或者直接卸载，长按就会恢复成小V。
 
+## 许可证
+
+[MIT](LICENSE)：可以随意使用、修改和再发布，保留版权声明即可，不提供任何担保。
+
 ## 说明
 
 Claude 和 Claude Duet 是 Anthropic 的产品，小V、OriginOS 是 vivo 的产品，名称归各自所有者。代码由 Claude 协助编写。
