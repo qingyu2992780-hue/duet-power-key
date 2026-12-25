@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Duet 电源键</string>
+    <string name="service_desc">长按电源键弹出小V时，自动关掉小V，改为弹出 Claude Duet 的语音小窗。一直按住约 2.5 秒仍是关机菜单。只接收小V的窗口通知，不读取屏幕内容，不联网。</string>
+</resources>

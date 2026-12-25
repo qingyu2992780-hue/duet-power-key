@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- packageNames 把事件限制在小V；canRetrieveWindowContent=false 表示不能读屏幕内容。 -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:canRetrieveWindowContent="false"
+    android:description="@string/service_desc"
+    android:notificationTimeout="0"
+    android:packageNames="com.vivo.ai.copilot"
+    android:settingsActivity="local.duetkey.MainActivity" />
